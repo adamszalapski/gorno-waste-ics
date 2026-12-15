@@ -2,10 +2,10 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//gorno-waste-ics//PL
 CALSCALE:GREGORIAN
-X-WR-CALNAME:Odpady Gmina Górno – Skorzeszyce\, Krajno Zagórze
+X-WR-CALNAME:Gmina Górno waste collection - Skorzeszyce\, Krajno Zagórze
 X-WR-TIMEZONE:Europe/Warsaw
 BEGIN:VEVENT
-UID:20270107-papier-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270107-paper-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:Papier
@@ -19,28 +19,28 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270111-metale-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270111-plastics_metals-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270115-szklo-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270115-glass-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270121-zmieszane-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270121-mixed-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270204-papier-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270204-paper-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270204
 SUMMARY:Papier
@@ -54,28 +54,28 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270208-metale-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270208-plastics_metals-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270208
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270212-szklo-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270212-glass-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270212
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270218-zmieszane-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270218-mixed-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270218
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270304-papier-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270304-paper-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270304
 SUMMARY:Papier
@@ -89,21 +89,21 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270308-metale-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270308-plastics_metals-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270308
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270312-szklo-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270312-glass-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270312
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270318-zmieszane-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270318-mixed-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270318
 SUMMARY:Odpady zmieszane
@@ -124,21 +124,21 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270413-papier-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270413-paper-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270413
 SUMMARY:Papier
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270414-zmieszane-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270414-mixed-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270414
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270419-metale-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270419-plastics_metals-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270419
 SUMMARY:Tworzywa sztuczne i metale
@@ -152,14 +152,14 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270423-szklo-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270423-glass-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270423
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270428-zmieszane-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270428-mixed-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270428
 SUMMARY:Odpady zmieszane
@@ -173,14 +173,14 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270511-papier-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270511-paper-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270511
 SUMMARY:Papier
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270512-zmieszane-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270512-mixed-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270512
 SUMMARY:Odpady zmieszane
@@ -194,21 +194,21 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270521-szklo-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270521-glass-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270521
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270524-metale-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270524-plastics_metals-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270524
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270526-zmieszane-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270526-mixed-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270526
 SUMMARY:Odpady zmieszane
@@ -222,14 +222,14 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270608-papier-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270608-paper-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270608
 SUMMARY:Papier
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270609-zmieszane-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270609-mixed-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270609
 SUMMARY:Odpady zmieszane
@@ -243,21 +243,21 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270621-metale-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270621-plastics_metals-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270621
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270623-zmieszane-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270623-mixed-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270623
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270625-szklo-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270625-glass-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270625
 SUMMARY:Szkło
@@ -271,14 +271,14 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270707-zmieszane-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270707-mixed-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270707
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270708-papier-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270708-paper-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270708
 SUMMARY:Papier
@@ -292,21 +292,21 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270719-metale-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270719-plastics_metals-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270719
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270721-zmieszane-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270721-mixed-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270721
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270723-szklo-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270723-glass-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270723
 SUMMARY:Szkło
@@ -320,14 +320,14 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270804-zmieszane-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270804-mixed-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270804
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270805-papier-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270805-paper-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270805
 SUMMARY:Papier
@@ -341,21 +341,21 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270816-metale-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270816-plastics_metals-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270816
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270818-zmieszane-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270818-mixed-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270818
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270820-szklo-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270820-glass-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270820
 SUMMARY:Szkło
@@ -369,7 +369,7 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270901-zmieszane-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270901-mixed-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270901
 SUMMARY:Odpady zmieszane
@@ -390,21 +390,21 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270915-zmieszane-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270915-mixed-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270915
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270917-papier-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270917-paper-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270917
 SUMMARY:Papier
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270920-metale-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270920-plastics_metals-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270920
 SUMMARY:Tworzywa sztuczne i metale
@@ -418,14 +418,14 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270924-szklo-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270924-glass-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270924
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270929-zmieszane-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20270929-mixed-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270929
 SUMMARY:Odpady zmieszane
@@ -439,21 +439,21 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271013-zmieszane-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20271013-mixed-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271013
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271015-papier-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20271015-paper-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271015
 SUMMARY:Papier
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271018-metale-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20271018-plastics_metals-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271018
 SUMMARY:Tworzywa sztuczne i metale
@@ -467,14 +467,14 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271022-szklo-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20271022-glass-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271022
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271027-zmieszane-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20271027-mixed-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271027
 SUMMARY:Odpady zmieszane
@@ -488,28 +488,28 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271108-metale-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20271108-plastics_metals-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271108
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271109-papier-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20271109-paper-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271109
 SUMMARY:Papier
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271112-szklo-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20271112-glass-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271112
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271118-zmieszane-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20271118-mixed-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271118
 SUMMARY:Odpady zmieszane
@@ -523,28 +523,28 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271209-papier-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20271209-paper-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271209
 SUMMARY:Papier
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271210-szklo-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20271210-glass-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271210
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271213-metale-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20271213-plastics_metals-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271213
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271215-zmieszane-skorzeszyce-krajno-zagorze@gorno-waste-ics
+UID:20271215-mixed-skorzeszyce-krajno-zagorze@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271215
 SUMMARY:Odpady zmieszane

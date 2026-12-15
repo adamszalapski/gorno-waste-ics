@@ -1,7 +1,7 @@
 """Sanity check of data/*.txt: weekday per fraction, spacing, duplicates, counts."""
 import collections, datetime as dt, sys
 from parse import load
-DAYS = "pn wt śr cz pt so nd".split()
+DAYS = "Mon Tue Wed Thu Fri Sat Sun".split()
 for year, groups in load():
     for slug, d in groups.items():
         print(f"== {year} {d['title']}")

@@ -2,10 +2,10 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//gorno-waste-ics//PL
 CALSCALE:GREGORIAN
-X-WR-CALNAME:Odpady Gmina Górno – Wola Jachowa\, Górno Zawada
+X-WR-CALNAME:Gmina Górno waste collection - Wola Jachowa\, Górno Zawada
 X-WR-TIMEZONE:Europe/Warsaw
 BEGIN:VEVENT
-UID:20270107-papier-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270107-paper-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:Papier
@@ -19,28 +19,28 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270113-zmieszane-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270113-mixed-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270113
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270125-metale-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270125-plastics_metals-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270125
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270129-szklo-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270129-glass-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270129
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270204-papier-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270204-paper-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270204
 SUMMARY:Papier
@@ -54,28 +54,28 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270210-zmieszane-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270210-mixed-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270210
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270222-metale-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270222-plastics_metals-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270222
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270226-szklo-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270226-glass-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270226
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270304-papier-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270304-paper-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270304
 SUMMARY:Papier
@@ -89,28 +89,28 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270310-zmieszane-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270310-mixed-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270310
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270322-metale-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270322-plastics_metals-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270322
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270326-szklo-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270326-glass-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270326
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270408-szklo-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270408-glass-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270408
 SUMMARY:Szkło
@@ -124,14 +124,14 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270409-zmieszane-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270409-mixed-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270409
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270413-papier-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270413-paper-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270413
 SUMMARY:Papier
@@ -145,14 +145,14 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270423-zmieszane-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270423-mixed-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270423
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270426-metale-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270426-plastics_metals-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270426
 SUMMARY:Tworzywa sztuczne i metale
@@ -166,7 +166,7 @@ SUMMARY:Odpady wielkogabarytowe
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270506-szklo-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270506-glass-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270506
 SUMMARY:Szkło
@@ -180,14 +180,14 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270507-zmieszane-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270507-mixed-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270507
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270511-papier-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270511-paper-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270511
 SUMMARY:Papier
@@ -201,21 +201,21 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270521-zmieszane-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270521-mixed-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270521
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270531-metale-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270531-plastics_metals-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270531
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270603-szklo-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270603-glass-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270603
 SUMMARY:Szkło
@@ -229,14 +229,14 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270604-zmieszane-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270604-mixed-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270604
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270608-papier-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270608-paper-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270608
 SUMMARY:Papier
@@ -250,21 +250,21 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270618-zmieszane-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270618-mixed-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270618
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270628-metale-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270628-plastics_metals-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270628
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270701-szklo-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270701-glass-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270701
 SUMMARY:Szkło
@@ -278,14 +278,14 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270702-zmieszane-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270702-mixed-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270702
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270708-papier-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270708-paper-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270708
 SUMMARY:Papier
@@ -299,14 +299,14 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270716-zmieszane-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270716-mixed-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270716
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270726-metale-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270726-plastics_metals-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270726
 SUMMARY:Tworzywa sztuczne i metale
@@ -320,21 +320,21 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270730-zmieszane-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270730-mixed-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270730
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270805-papier-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270805-paper-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270805
 SUMMARY:Papier
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270806-szklo-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270806-glass-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270806
 SUMMARY:Szkło
@@ -348,14 +348,14 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270813-zmieszane-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270813-mixed-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270813
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270823-metale-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270823-plastics_metals-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270823
 SUMMARY:Tworzywa sztuczne i metale
@@ -369,7 +369,7 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270827-zmieszane-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270827-mixed-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270827
 SUMMARY:Odpady zmieszane
@@ -383,7 +383,7 @@ SUMMARY:Odpady wielkogabarytowe
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270909-szklo-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270909-glass-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270909
 SUMMARY:Szkło
@@ -397,14 +397,14 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270910-zmieszane-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270910-mixed-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270910
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270917-papier-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270917-paper-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270917
 SUMMARY:Papier
@@ -418,21 +418,21 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270924-zmieszane-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270924-mixed-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270924
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270927-metale-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20270927-plastics_metals-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270927
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271007-szklo-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20271007-glass-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271007
 SUMMARY:Szkło
@@ -446,14 +446,14 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271008-zmieszane-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20271008-mixed-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271008
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271015-papier-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20271015-paper-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271015
 SUMMARY:Papier
@@ -467,14 +467,14 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271022-zmieszane-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20271022-mixed-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271022
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271025-metale-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20271025-plastics_metals-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271025
 SUMMARY:Tworzywa sztuczne i metale
@@ -488,28 +488,28 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271109-papier-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20271109-paper-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271109
 SUMMARY:Papier
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271116-zmieszane-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20271116-mixed-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271116
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271126-szklo-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20271126-glass-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271126
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271129-metale-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20271129-plastics_metals-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271129
 SUMMARY:Tworzywa sztuczne i metale
@@ -523,28 +523,28 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271209-papier-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20271209-paper-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271209
 SUMMARY:Papier
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271214-zmieszane-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20271214-mixed-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271214
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271222-szklo-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20271222-glass-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271222
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271227-metale-wola-jachowa-gorno-zawada@gorno-waste-ics
+UID:20271227-plastics_metals-wola-jachowa-gorno-zawada@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271227
 SUMMARY:Tworzywa sztuczne i metale

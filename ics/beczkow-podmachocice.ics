@@ -2,7 +2,7 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//gorno-waste-ics//PL
 CALSCALE:GREGORIAN
-X-WR-CALNAME:Odpady Gmina Górno – Bęczków\, Podmąchocice
+X-WR-CALNAME:Gmina Górno waste collection - Bęczków\, Podmąchocice
 X-WR-TIMEZONE:Europe/Warsaw
 BEGIN:VEVENT
 UID:20270108-bio-beczkow-podmachocice@gorno-waste-ics
@@ -12,28 +12,28 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270114-papier-beczkow-podmachocice@gorno-waste-ics
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270114
-SUMMARY:Papier
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20270114-zmieszane-beczkow-podmachocice@gorno-waste-ics
+UID:20270114-mixed-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270125-metale-beczkow-podmachocice@gorno-waste-ics
+UID:20270114-paper-beczkow-podmachocice@gorno-waste-ics
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270114
+SUMMARY:Papier
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270125-plastics_metals-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270125
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270129-szklo-beczkow-podmachocice@gorno-waste-ics
+UID:20270129-glass-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270129
 SUMMARY:Szkło
@@ -47,28 +47,28 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270211-papier-beczkow-podmachocice@gorno-waste-ics
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270211
-SUMMARY:Papier
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20270211-zmieszane-beczkow-podmachocice@gorno-waste-ics
+UID:20270211-mixed-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270211
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270222-metale-beczkow-podmachocice@gorno-waste-ics
+UID:20270211-paper-beczkow-podmachocice@gorno-waste-ics
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270211
+SUMMARY:Papier
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270222-plastics_metals-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270222
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270226-szklo-beczkow-podmachocice@gorno-waste-ics
+UID:20270226-glass-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270226
 SUMMARY:Szkło
@@ -82,28 +82,28 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270311-papier-beczkow-podmachocice@gorno-waste-ics
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270311
-SUMMARY:Papier
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20270311-zmieszane-beczkow-podmachocice@gorno-waste-ics
+UID:20270311-mixed-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270311
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270322-metale-beczkow-podmachocice@gorno-waste-ics
+UID:20270311-paper-beczkow-podmachocice@gorno-waste-ics
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270311
+SUMMARY:Papier
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270322-plastics_metals-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270322
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270326-szklo-beczkow-podmachocice@gorno-waste-ics
+UID:20270326-glass-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270326
 SUMMARY:Szkło
@@ -117,14 +117,14 @@ SUMMARY:Odpady wielkogabarytowe
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270408-szklo-beczkow-podmachocice@gorno-waste-ics
+UID:20270408-glass-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270408
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270408-zmieszane-beczkow-podmachocice@gorno-waste-ics
+UID:20270408-mixed-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270408
 SUMMARY:Odpady zmieszane
@@ -138,17 +138,17 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270422-papier-beczkow-podmachocice@gorno-waste-ics
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270422
-SUMMARY:Papier
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20270422-zmieszane-beczkow-podmachocice@gorno-waste-ics
+UID:20270422-mixed-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270422
 SUMMARY:Odpady zmieszane
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270422-paper-beczkow-podmachocice@gorno-waste-ics
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270422
+SUMMARY:Papier
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -159,21 +159,21 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270426-metale-beczkow-podmachocice@gorno-waste-ics
+UID:20270426-plastics_metals-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270426
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270506-szklo-beczkow-podmachocice@gorno-waste-ics
+UID:20270506-glass-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270506
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270506-zmieszane-beczkow-podmachocice@gorno-waste-ics
+UID:20270506-mixed-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270506
 SUMMARY:Odpady zmieszane
@@ -187,17 +187,17 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270520-papier-beczkow-podmachocice@gorno-waste-ics
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270520
-SUMMARY:Papier
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20270520-zmieszane-beczkow-podmachocice@gorno-waste-ics
+UID:20270520-mixed-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270520
 SUMMARY:Odpady zmieszane
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270520-paper-beczkow-podmachocice@gorno-waste-ics
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270520
+SUMMARY:Papier
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -208,21 +208,21 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270531-metale-beczkow-podmachocice@gorno-waste-ics
+UID:20270531-plastics_metals-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270531
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270603-szklo-beczkow-podmachocice@gorno-waste-ics
+UID:20270603-glass-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270603
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270603-zmieszane-beczkow-podmachocice@gorno-waste-ics
+UID:20270603-mixed-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270603
 SUMMARY:Odpady zmieszane
@@ -236,17 +236,17 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270617-papier-beczkow-podmachocice@gorno-waste-ics
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270617
-SUMMARY:Papier
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20270617-zmieszane-beczkow-podmachocice@gorno-waste-ics
+UID:20270617-mixed-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270617
 SUMMARY:Odpady zmieszane
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270617-paper-beczkow-podmachocice@gorno-waste-ics
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270617
+SUMMARY:Papier
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -257,21 +257,21 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270628-metale-beczkow-podmachocice@gorno-waste-ics
+UID:20270628-plastics_metals-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270628
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270701-szklo-beczkow-podmachocice@gorno-waste-ics
+UID:20270701-glass-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270701
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270701-zmieszane-beczkow-podmachocice@gorno-waste-ics
+UID:20270701-mixed-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270701
 SUMMARY:Odpady zmieszane
@@ -285,17 +285,17 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270715-papier-beczkow-podmachocice@gorno-waste-ics
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270715
-SUMMARY:Papier
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20270715-zmieszane-beczkow-podmachocice@gorno-waste-ics
+UID:20270715-mixed-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270715
 SUMMARY:Odpady zmieszane
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270715-paper-beczkow-podmachocice@gorno-waste-ics
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270715
+SUMMARY:Papier
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -306,14 +306,14 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270726-metale-beczkow-podmachocice@gorno-waste-ics
+UID:20270726-plastics_metals-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270726
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270729-zmieszane-beczkow-podmachocice@gorno-waste-ics
+UID:20270729-mixed-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270729
 SUMMARY:Odpady zmieszane
@@ -327,24 +327,24 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270806-szklo-beczkow-podmachocice@gorno-waste-ics
+UID:20270806-glass-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270806
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270812-papier-beczkow-podmachocice@gorno-waste-ics
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270812
-SUMMARY:Papier
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20270812-zmieszane-beczkow-podmachocice@gorno-waste-ics
+UID:20270812-mixed-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270812
 SUMMARY:Odpady zmieszane
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-paper-beczkow-podmachocice@gorno-waste-ics
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270812
+SUMMARY:Papier
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -355,14 +355,14 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270823-metale-beczkow-podmachocice@gorno-waste-ics
+UID:20270823-plastics_metals-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270823
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270826-zmieszane-beczkow-podmachocice@gorno-waste-ics
+UID:20270826-mixed-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270826
 SUMMARY:Odpady zmieszane
@@ -383,14 +383,14 @@ SUMMARY:Odpady wielkogabarytowe
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270909-szklo-beczkow-podmachocice@gorno-waste-ics
+UID:20270909-glass-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270909
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270909-zmieszane-beczkow-podmachocice@gorno-waste-ics
+UID:20270909-mixed-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270909
 SUMMARY:Odpady zmieszane
@@ -404,17 +404,17 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270923-papier-beczkow-podmachocice@gorno-waste-ics
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270923
-SUMMARY:Papier
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20270923-zmieszane-beczkow-podmachocice@gorno-waste-ics
+UID:20270923-mixed-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270923
 SUMMARY:Odpady zmieszane
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270923-paper-beczkow-podmachocice@gorno-waste-ics
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270923
+SUMMARY:Papier
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -425,21 +425,21 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270927-metale-beczkow-podmachocice@gorno-waste-ics
+UID:20270927-plastics_metals-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270927
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271007-szklo-beczkow-podmachocice@gorno-waste-ics
+UID:20271007-glass-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271007
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271007-zmieszane-beczkow-podmachocice@gorno-waste-ics
+UID:20271007-mixed-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271007
 SUMMARY:Odpady zmieszane
@@ -453,17 +453,17 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271021-papier-beczkow-podmachocice@gorno-waste-ics
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20271021
-SUMMARY:Papier
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20271021-zmieszane-beczkow-podmachocice@gorno-waste-ics
+UID:20271021-mixed-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271021
 SUMMARY:Odpady zmieszane
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271021-paper-beczkow-podmachocice@gorno-waste-ics
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271021
+SUMMARY:Papier
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -474,7 +474,7 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271025-metale-beczkow-podmachocice@gorno-waste-ics
+UID:20271025-plastics_metals-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271025
 SUMMARY:Tworzywa sztuczne i metale
@@ -488,28 +488,28 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271110-papier-beczkow-podmachocice@gorno-waste-ics
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20271110
-SUMMARY:Papier
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20271110-zmieszane-beczkow-podmachocice@gorno-waste-ics
+UID:20271110-mixed-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271110
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271126-szklo-beczkow-podmachocice@gorno-waste-ics
+UID:20271110-paper-beczkow-podmachocice@gorno-waste-ics
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271110
+SUMMARY:Papier
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271126-glass-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271126
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271129-metale-beczkow-podmachocice@gorno-waste-ics
+UID:20271129-plastics_metals-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271129
 SUMMARY:Tworzywa sztuczne i metale
@@ -523,28 +523,28 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271207-papier-beczkow-podmachocice@gorno-waste-ics
+UID:20271207-paper-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271207
 SUMMARY:Papier
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271208-zmieszane-beczkow-podmachocice@gorno-waste-ics
+UID:20271208-mixed-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271208
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271222-szklo-beczkow-podmachocice@gorno-waste-ics
+UID:20271222-glass-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271222
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271227-metale-beczkow-podmachocice@gorno-waste-ics
+UID:20271227-plastics_metals-beczkow-podmachocice@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271227
 SUMMARY:Tworzywa sztuczne i metale

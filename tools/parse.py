@@ -2,11 +2,11 @@
 import datetime as dt, pathlib, re
 
 DATA = pathlib.Path(__file__).resolve().parent.parent / "data"
-FRACTIONS = {  # key -> SUMMARY used in the ICS (what WCS shows as the waste type)
-    "metale": "Tworzywa sztuczne i metale",
-    "papier": "Papier",
-    "szklo": "Szkło",
-    "zmieszane": "Odpady zmieszane",
+FRACTIONS = {  # key -> SUMMARY used in the ICS (Polish on purpose: it is the waste type users see)
+    "plastics_metals": "Tworzywa sztuczne i metale",
+    "paper": "Papier",
+    "glass": "Szkło",
+    "mixed": "Odpady zmieszane",
     "bio": "Bioodpady",
     "bulky": "Odpady wielkogabarytowe",
 }

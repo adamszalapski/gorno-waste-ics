@@ -22,7 +22,7 @@ def main():
     for slug, g in groups.items():
         lines = [
             "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//gorno-waste-ics//PL",
-            "CALSCALE:GREGORIAN", f"X-WR-CALNAME:{esc('Odpady Gmina Górno – ' + g['title'])}",
+            "CALSCALE:GREGORIAN", f"X-WR-CALNAME:{esc('Gmina Górno waste collection - ' + g['title'])}",
             "X-WR-TIMEZONE:Europe/Warsaw",
         ]
         for day, key, year in sorted(g["events"], key=lambda e: (e[0], e[1])):

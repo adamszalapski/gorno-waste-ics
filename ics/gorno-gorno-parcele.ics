@@ -2,10 +2,10 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//gorno-waste-ics//PL
 CALSCALE:GREGORIAN
-X-WR-CALNAME:Odpady Gmina Górno – Górno\, Górno Parcele
+X-WR-CALNAME:Gmina Górno waste collection - Górno\, Górno Parcele
 X-WR-TIMEZONE:Europe/Warsaw
 BEGIN:VEVENT
-UID:20270107-zmieszane-gorno-gorno-parcele@gorno-waste-ics
+UID:20270107-mixed-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:Odpady zmieszane
@@ -19,28 +19,28 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270108-szklo-gorno-gorno-parcele@gorno-waste-ics
+UID:20270108-glass-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270114-papier-gorno-gorno-parcele@gorno-waste-ics
+UID:20270114-paper-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Papier
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270118-metale-gorno-gorno-parcele@gorno-waste-ics
+UID:20270118-plastics_metals-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270118
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270204-zmieszane-gorno-gorno-parcele@gorno-waste-ics
+UID:20270204-mixed-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270204
 SUMMARY:Odpady zmieszane
@@ -54,28 +54,28 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270205-szklo-gorno-gorno-parcele@gorno-waste-ics
+UID:20270205-glass-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270205
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270211-papier-gorno-gorno-parcele@gorno-waste-ics
+UID:20270211-paper-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270211
 SUMMARY:Papier
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270215-metale-gorno-gorno-parcele@gorno-waste-ics
+UID:20270215-plastics_metals-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270215
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270304-zmieszane-gorno-gorno-parcele@gorno-waste-ics
+UID:20270304-mixed-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270304
 SUMMARY:Odpady zmieszane
@@ -89,21 +89,21 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270305-szklo-gorno-gorno-parcele@gorno-waste-ics
+UID:20270305-glass-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270305
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270311-papier-gorno-gorno-parcele@gorno-waste-ics
+UID:20270311-paper-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270311
 SUMMARY:Papier
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270315-metale-gorno-gorno-parcele@gorno-waste-ics
+UID:20270315-plastics_metals-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270315
 SUMMARY:Tworzywa sztuczne i metale
@@ -117,28 +117,28 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270412-metale-gorno-gorno-parcele@gorno-waste-ics
+UID:20270412-plastics_metals-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270412
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270413-zmieszane-gorno-gorno-parcele@gorno-waste-ics
+UID:20270413-mixed-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270413
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270416-szklo-gorno-gorno-parcele@gorno-waste-ics
+UID:20270416-glass-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270416
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270422-papier-gorno-gorno-parcele@gorno-waste-ics
+UID:20270422-paper-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270422
 SUMMARY:Papier
@@ -152,7 +152,7 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270427-zmieszane-gorno-gorno-parcele@gorno-waste-ics
+UID:20270427-mixed-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270427
 SUMMARY:Odpady zmieszane
@@ -173,28 +173,28 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270511-zmieszane-gorno-gorno-parcele@gorno-waste-ics
+UID:20270511-mixed-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270511
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270514-szklo-gorno-gorno-parcele@gorno-waste-ics
+UID:20270514-glass-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270514
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270517-metale-gorno-gorno-parcele@gorno-waste-ics
+UID:20270517-plastics_metals-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270517
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270520-papier-gorno-gorno-parcele@gorno-waste-ics
+UID:20270520-paper-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270520
 SUMMARY:Papier
@@ -208,7 +208,7 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270525-zmieszane-gorno-gorno-parcele@gorno-waste-ics
+UID:20270525-mixed-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270525
 SUMMARY:Odpady zmieszane
@@ -222,28 +222,28 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270608-zmieszane-gorno-gorno-parcele@gorno-waste-ics
+UID:20270608-mixed-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270608
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270611-szklo-gorno-gorno-parcele@gorno-waste-ics
+UID:20270611-glass-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270611
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270614-metale-gorno-gorno-parcele@gorno-waste-ics
+UID:20270614-plastics_metals-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270614
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270617-papier-gorno-gorno-parcele@gorno-waste-ics
+UID:20270617-paper-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270617
 SUMMARY:Papier
@@ -257,7 +257,7 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270622-zmieszane-gorno-gorno-parcele@gorno-waste-ics
+UID:20270622-mixed-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270622
 SUMMARY:Odpady zmieszane
@@ -271,28 +271,28 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270706-zmieszane-gorno-gorno-parcele@gorno-waste-ics
+UID:20270706-mixed-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270706
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270709-szklo-gorno-gorno-parcele@gorno-waste-ics
+UID:20270709-glass-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270709
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270712-metale-gorno-gorno-parcele@gorno-waste-ics
+UID:20270712-plastics_metals-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270712
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270715-papier-gorno-gorno-parcele@gorno-waste-ics
+UID:20270715-paper-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270715
 SUMMARY:Papier
@@ -306,7 +306,7 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270720-zmieszane-gorno-gorno-parcele@gorno-waste-ics
+UID:20270720-mixed-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270720
 SUMMARY:Odpady zmieszane
@@ -320,28 +320,28 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270803-zmieszane-gorno-gorno-parcele@gorno-waste-ics
+UID:20270803-mixed-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270803
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270806-szklo-gorno-gorno-parcele@gorno-waste-ics
+UID:20270806-glass-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270806
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270809-metale-gorno-gorno-parcele@gorno-waste-ics
+UID:20270809-plastics_metals-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270809
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270812-papier-gorno-gorno-parcele@gorno-waste-ics
+UID:20270812-paper-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270812
 SUMMARY:Papier
@@ -355,7 +355,7 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270817-zmieszane-gorno-gorno-parcele@gorno-waste-ics
+UID:20270817-mixed-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270817
 SUMMARY:Odpady zmieszane
@@ -369,7 +369,7 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270831-zmieszane-gorno-gorno-parcele@gorno-waste-ics
+UID:20270831-mixed-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270831
 SUMMARY:Odpady zmieszane
@@ -390,28 +390,28 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270913-metale-gorno-gorno-parcele@gorno-waste-ics
+UID:20270913-plastics_metals-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270913
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270914-zmieszane-gorno-gorno-parcele@gorno-waste-ics
+UID:20270914-mixed-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270914
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270917-szklo-gorno-gorno-parcele@gorno-waste-ics
+UID:20270917-glass-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270917
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270923-papier-gorno-gorno-parcele@gorno-waste-ics
+UID:20270923-paper-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270923
 SUMMARY:Papier
@@ -425,7 +425,7 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270928-zmieszane-gorno-gorno-parcele@gorno-waste-ics
+UID:20270928-mixed-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270928
 SUMMARY:Odpady zmieszane
@@ -439,28 +439,28 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271011-metale-gorno-gorno-parcele@gorno-waste-ics
+UID:20271011-plastics_metals-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271011
 SUMMARY:Tworzywa sztuczne i metale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271012-zmieszane-gorno-gorno-parcele@gorno-waste-ics
+UID:20271012-mixed-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271012
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271015-szklo-gorno-gorno-parcele@gorno-waste-ics
+UID:20271015-glass-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271015
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271021-papier-gorno-gorno-parcele@gorno-waste-ics
+UID:20271021-paper-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271021
 SUMMARY:Papier
@@ -474,7 +474,7 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271026-zmieszane-gorno-gorno-parcele@gorno-waste-ics
+UID:20271026-mixed-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271026
 SUMMARY:Odpady zmieszane
@@ -488,28 +488,28 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271105-szklo-gorno-gorno-parcele@gorno-waste-ics
+UID:20271105-glass-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271105
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271109-zmieszane-gorno-gorno-parcele@gorno-waste-ics
+UID:20271109-mixed-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271109
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271110-papier-gorno-gorno-parcele@gorno-waste-ics
+UID:20271110-paper-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271110
 SUMMARY:Papier
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271115-metale-gorno-gorno-parcele@gorno-waste-ics
+UID:20271115-plastics_metals-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271115
 SUMMARY:Tworzywa sztuczne i metale
@@ -523,28 +523,28 @@ SUMMARY:Bioodpady
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271203-szklo-gorno-gorno-parcele@gorno-waste-ics
+UID:20271203-glass-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271203
 SUMMARY:Szkło
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271207-papier-gorno-gorno-parcele@gorno-waste-ics
+UID:20271207-paper-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271207
 SUMMARY:Papier
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271209-zmieszane-gorno-gorno-parcele@gorno-waste-ics
+UID:20271209-mixed-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271209
 SUMMARY:Odpady zmieszane
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20271220-metale-gorno-gorno-parcele@gorno-waste-ics
+UID:20271220-plastics_metals-gorno-gorno-parcele@gorno-waste-ics
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271220
 SUMMARY:Tworzywa sztuczne i metale
