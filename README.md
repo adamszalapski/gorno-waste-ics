@@ -6,7 +6,7 @@ The municipality publishes the schedule only as a PDF on <https://www.gorno.pl>
 (section "Gospodarka odpadami komunalnymi"), with no calendar feed or API. The dates are therefore
 transcribed by hand into `data/<year>.txt` and turned into one ICS file per collection area.
 The feeds work with the [Waste Collection Schedule](https://github.com/mampfes/hacs_waste_collection_schedule)
-Home Assistant integration (generic `ics` source) and with any calendar app that can subscribe to an ICS URL.
+Home Assistant integration (`gorno_pl` source, or the generic `ics` source) and with any calendar app that can subscribe to an ICS URL.
 
 ## Files
 
@@ -27,7 +27,24 @@ Waste types (`SUMMARY`, kept in Polish as the municipality names them): Tworzywa
 Odpady wielkogabarytowe (bulky waste, electronics, ash; two dates a year).
 Every file contains all published years, so the URLs stay stable.
 
+**Do not rename the files or the waste types:** the `gorno_pl` source of Waste Collection Schedule
+and existing calendar subscriptions depend on them.
+
 ## Home Assistant (Waste Collection Schedule)
+
+In the UI: add the *Waste Collection Schedule* integration, choose Poland, then *Gmina Górno*, and pick
+your village from the list. In YAML:
+
+```yaml
+waste_collection_schedule:
+  sources:
+    - name: gorno_pl
+      args:
+        village: Górno Parcele
+```
+
+Versions without the `gorno_pl` source (3.0.0 and older) use the generic `ics` source with the URL of
+the file for your area. This keeps working in newer versions too:
 
 ```yaml
 waste_collection_schedule:
@@ -47,5 +64,3 @@ waste_collection_schedule:
 
 This is an unofficial transcription. If it differs from the schedule on gorno.pl, the municipality's
 schedule is authoritative. Corrections are welcome as issues or pull requests against `data/`.
-For 2027, one entry was corrected against an obvious typo in the PDF (Bęczków, mixed: "3.06 ; 17.01"
-entered as 17.06, a 14-day interval).

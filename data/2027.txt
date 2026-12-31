@@ -3,7 +3,6 @@
 # Fraction keys: plastics_metals (plastics and metals), paper, glass, mixed, bio, bulky.
 # "weekly: <fraction>=<weekday, 0=Monday>" = collected every week for the whole year.
 # "bulky:" = furniture, bulky waste, electrical/electronic equipment, ash (2 dates per year).
-# Typo fixed against the PDF: beczkow-podmachocice mixed reads "3.06 ; 17.01", entered as 17.06.
 
 [cedzyna]
 title: Cedzyna
