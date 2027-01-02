@@ -1,9 +1,8 @@
-"""Generate ics/<group>.ics (all years from data/*.txt) and wcs/gorno_pl.yaml."""
+"""Generate ics/<group>.ics (all years from data/*.txt)."""
 import collections, pathlib
 from parse import FRACTIONS, load
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-RAW = "https://raw.githubusercontent.com/{owner}/gorno-waste-ics/main/ics/{slug}.ics"
 
 def esc(s):
     return s.replace("\\", "\\\\").replace(",", "\\,").replace(";", "\\;")
@@ -37,8 +36,6 @@ def main():
             ]
         lines.append("END:VCALENDAR")
         (ROOT / "ics" / f"{slug}.ics").write_bytes(("\r\n".join(lines) + "\r\n").encode())
-    table = "\n".join(f"      | {g['title']} | `{s}` |" for s, g in groups.items())
     print(f"{len(groups)} calendars written")
-    print(table)
 
 main()
